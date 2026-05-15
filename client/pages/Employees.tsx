@@ -1328,8 +1328,8 @@ export default function Employees() {
         <tr>
           <td>${s.date}</td>
           <td>${emp ? emp.firstName + " " + emp.lastName : ""}</td>
-          <td class="right">c${nf(s.amount)}</td>
-          <td class="right">c${(Number(s.commission) || 0).toFixed(2)}</td>
+          <td class="right">${nf(s.amount)}<span style="font-size:0.75em;vertical-align:super;">c</span></td>
+          <td class="right">${(Number(s.commission) || 0).toFixed(2)}<span style="font-size:0.75em;vertical-align:super;">c</span></td>
         </tr>`;
       })
       .join("");
